@@ -1,0 +1,1108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shoppingcart\\ordercompleted.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shoppingcart\\ordercompleted.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shoppingcart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shoppingcart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shoppingcart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shoppingcart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shared\\_navpartial.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shared\\_navpartial.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shared\\_navpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shared\\_navpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shared\\_homepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shared\\_homepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\order\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\order\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\order\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\order\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\wwwroot\\images\\prod-2.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\wwwroot\\images\\prod-2.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\wwwroot\\images\\product-1.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\wwwroot\\images\\product-1.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\extensions\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\extensions\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\migrations\\20240415120811_final.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\migrations\\20240415120811_final.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\migrations\\20240410151044_orderrepositoryversion2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\migrations\\20240410151044_orderrepositoryversion2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\migrations\\20240410133806_orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\migrations\\20240410133806_orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\migrations\\20240409023156_intialorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\migrations\\20240409023156_intialorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\migrations\\20240407145912_extendidentityuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\migrations\\20240407145912_extendidentityuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\migrations\\20240407144618_addidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\migrations\\20240407144618_addidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\migrations\\20240407115915_update_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\migrations\\20240407115915_update_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\migrations\\20240407112455_basic_database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\migrations\\20240407112455_basic_database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\sd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\sd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\repositories\\eforderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\repositories\\eforderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\repositories\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\repositories\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|c:\\users\\cuong\\onedrive\\documents\\7345-nguyenquoccuong\\important\\thuan important\\project-website\\project-website\\controllers\\feedbackcotroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D158C70-A8CD-4479-B3F4-144E50BED680}|Project-WEBSITE\\Project-WEBSITE.csproj|solutionrelative:project-website\\controllers\\feedbackcotroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-14T07:16:19.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_NavPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_NavPartial.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Shared\\_NavPartial.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_NavPartial.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Shared\\_NavPartial.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAAB0AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T14:34:40.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\ShoppingCart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\ShoppingCart\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\ShoppingCart\\Checkout.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\ShoppingCart\\Checkout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T14:45:02.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\ShoppingCart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\ShoppingCart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\ShoppingCart\\Index.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\ShoppingCart\\Index.cshtml",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAAAFcAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-12T03:38:18.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderCompleted.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\ShoppingCart\\OrderCompleted.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\ShoppingCart\\OrderCompleted.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\ShoppingCart\\OrderCompleted.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\ShoppingCart\\OrderCompleted.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T15:05:25.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Program.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Program.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Program.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Program.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAQwCsAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T13:13:10.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_NavPartial.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_NavPartial.cshtml.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Shared\\_NavPartial.cshtml.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_NavPartial.cshtml.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Shared\\_NavPartial.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-14T07:16:32.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-14T07:16:09.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-14T07:16:05.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Product\\Index.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-14T07:15:52.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-14T07:15:35.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:55:19.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Product\\Details.cshtml",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-14T07:14:24.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Order\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Order\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Order\\Edit.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Order\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:55:58.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Order\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Order\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Order\\Delete.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Order\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:55:50.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Order\\Details.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Order\\Details.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Order\\Details.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Order\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:55:53.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:55:30.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_HomePartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_HomePartial.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Shared\\_HomePartial.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shared\\_HomePartial.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Shared\\_HomePartial.cshtml",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABoAAABVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-12T04:00:13.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-14T07:14:57.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-14T07:14:51.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Product\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:55:25.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:41:58.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Shop\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Shop\\Index.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Shop\\Index.cshtml",
+              "ViewState": "AQIAAGMAAAAAAAAAAIBJwAYAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:42:17.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:42:00.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\appsettings.json",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\appsettings.json",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\appsettings.json",
+              "RelativeToolTip": "Project-WEBSITE\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-06-12T01:50:36.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "prod-2.png",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\wwwroot\\images\\prod-2.png",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\wwwroot\\images\\prod-2.png",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\wwwroot\\images\\prod-2.png",
+              "RelativeToolTip": "Project-WEBSITE\\wwwroot\\images\\prod-2.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2024-06-12T03:26:22.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "product-1.jpg",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\wwwroot\\images\\product-1.jpg",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\wwwroot\\images\\product-1.jpg",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\wwwroot\\images\\product-1.jpg",
+              "RelativeToolTip": "Project-WEBSITE\\wwwroot\\images\\product-1.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2024-06-12T03:26:14.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Extensions\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Extensions\\SessionExtensions.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Extensions\\SessionExtensions.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Extensions\\SessionExtensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T15:00:25.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T15:18:05.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20240415120811_final.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240415120811_final.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Migrations\\20240415120811_final.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240415120811_final.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Migrations\\20240415120811_final.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAGBrwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T15:00:00.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Project-WEBSITE\\wwwroot\\css\\site.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-06-12T01:28:48.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AQIAAPMBAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T15:00:02.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20240410151044_OrderRepositoryVersion2.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240410151044_OrderRepositoryVersion2.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Migrations\\20240410151044_OrderRepositoryVersion2.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240410151044_OrderRepositoryVersion2.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Migrations\\20240410151044_OrderRepositoryVersion2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:58.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Controllers\\CategoryController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAuwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T12:56:30.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20240410133806_OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240410133806_OrderRepository.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Migrations\\20240410133806_OrderRepository.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240410133806_OrderRepository.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Migrations\\20240410133806_OrderRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:56.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20240409023156_intialOrder.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240409023156_intialOrder.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Migrations\\20240409023156_intialOrder.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240409023156_intialOrder.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Migrations\\20240409023156_intialOrder.cs",
+              "ViewState": "AQIAAD0AAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:52.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20240407145912_ExtendIdentityUser.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240407145912_ExtendIdentityUser.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Migrations\\20240407145912_ExtendIdentityUser.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240407145912_ExtendIdentityUser.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Migrations\\20240407145912_ExtendIdentityUser.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:49.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20240407144618_AddIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240407144618_AddIdentity.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Migrations\\20240407144618_AddIdentity.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240407144618_AddIdentity.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Migrations\\20240407144618_AddIdentity.cs",
+              "ViewState": "AQIAAMQAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:40.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20240407115915_Update_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240407115915_Update_Repository.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Migrations\\20240407115915_Update_Repository.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240407115915_Update_Repository.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Migrations\\20240407115915_Update_Repository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:39.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20240407112455_Basic_Database.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240407112455_Basic_Database.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Migrations\\20240407112455_Basic_Database.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Migrations\\20240407112455_Basic_Database.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Migrations\\20240407112455_Basic_Database.cs",
+              "ViewState": "AQIAAD0AAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:33.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\ShoppingCart.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\ShoppingCart.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\ShoppingCart.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:27.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SD.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\SD.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\SD.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\SD.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\SD.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:26.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\ProductImage.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\ProductImage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:24.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\OrderDetail.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:18.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:13.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\Category.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\Category.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:12.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\CartItem.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\CartItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:11.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:11.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:09.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\Order.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\Order.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T14:51:38.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\Product.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T13:14:01.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Repositories\\IProductRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:05.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "FeedBack.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\FeedBack.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Models\\FeedBack.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Models\\FeedBack.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Models\\FeedBack.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T12:56:37.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Repositories\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\IOrderRepository.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Repositories\\IOrderRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:03.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Repositories\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Repositories\\ICategoryRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:59:02.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "EFProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\EFProductRepository.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Repositories\\EFProductRepository.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\EFProductRepository.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Repositories\\EFProductRepository.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:58:57.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "EFOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\EFOrderRepository.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Repositories\\EFOrderRepository.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\EFOrderRepository.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Repositories\\EFOrderRepository.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:58:54.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "EFCategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\EFCategoryRepository.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Repositories\\EFCategoryRepository.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Repositories\\EFCategoryRepository.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Repositories\\EFCategoryRepository.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAxwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-11T14:58:48.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:58:27.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Category\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:58:24.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-11T14:58:21.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Project-WEBSITE\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAUwCUAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-15T14:25:29.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAwBwAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T14:29:24.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "FeedBackCotroller.cs",
+              "DocumentMoniker": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Controllers\\FeedBackCotroller.cs",
+              "RelativeDocumentMoniker": "Project-WEBSITE\\Controllers\\FeedBackCotroller.cs",
+              "ToolTip": "C:\\Users\\cuong\\OneDrive\\Documents\\7345-NguyenQuocCuong\\Important\\Thuan Important\\Project-WEBSITE\\Project-WEBSITE\\Controllers\\FeedBackCotroller.cs",
+              "RelativeToolTip": "Project-WEBSITE\\Controllers\\FeedBackCotroller.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAADwvygAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T12:55:25.389Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
